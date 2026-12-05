@@ -12,7 +12,9 @@ Windows file protection for vibe coders and AI-assisted software developers. Kee
 
 ## See the approval workflow
 
-![Actual AICL popup examples](docs/pictures/ALL-POPUPS-1-first-look.png)
+![Animated walkthrough of existing AICL popup screenshots](docs/pictures/approval-walkthrough.gif)
+
+*Animated screenshot walkthrough, not live application footage.* [Static screenshot](docs/pictures/ALL-POPUPS-1-first-look.png)
 
 [See the expanded details](docs/pictures/ALL-POPUPS-2-details.png) · [Understand the five popup types](docs/2-POPUPS.md)
 
