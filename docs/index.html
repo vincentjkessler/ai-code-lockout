@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Code Lockout · Stop AIs from breaking code that already works</title>
-<meta name="description" content="Windows itself locks your finished code. Every AI can read it, none can overwrite it. Approve exact changes with one key. Free app. Pro is $19, once.">
+<meta name="description" content="Windows permissions protect locked files from ordinary writes while keeping them readable. Approve exact changes with one key. Free app. Pro is $19, once.">
 <link rel="icon" href="lockout_icon.png">
 <style>
 :root{--bg:#0b0e14;--card:#141923;--line:#222938;--fg:#f1f5f9;--dim:#94a3b8;--grn:#10b981;--org:#e0812b;--red:#ef4444;--blu:#3b82f6}
@@ -35,9 +35,10 @@ footer{color:var(--dim);font-size:13px;padding:50px 0 40px;border-top:1px solid 
 
 <span class="tag">BETA · WINDOWS 10/11</span>
 <h1>Stop AIs from breaking code that already works.</h1>
-<p class="sub">You asked for a bigger button. The AI "improved" your checkout math too. AI Code Lockout hands your finished code to <b>Windows itself</b>: every AI can still read it, none can overwrite it, and you approve exact changes with one key.</p>
+<p class="sub">You asked for a bigger button. The AI "improved" your checkout math too. AI Code Lockout hands your finished code to <b>Windows itself</b>: ordinary programs can still read locked files but cannot write to them without approval; review exact changes before you decide.</p>
 <div class="cta"><a class="btn" href="https://kesslerian40.gumroad.com/l/ajjiz">Get Pro · $19</a><a class="btn" href="https://github.com/vincentjkessler/ai-code-lockout/releases/latest">Download free</a><span class="small">Pro is one payment. Refund if it doesn't work for you.</span></div>
 
+<div class="small" style="margin-top:38px">Illustrative approval scenario</div>
 <div class="demo">
 <div class="o">✏ EDIT?  Claude wants this exact change to a locked file:</div>
 <div>checkout_math.js · +1 line added · −1 removed</div>
@@ -45,11 +46,11 @@ footer{color:var(--dim);font-size:13px;padding:50px 0 40px;border-top:1px solid 
 <div class="a">+  return subtotal * 1.08;</div>
 <div class="d">Why: "the user asked to update the tax rate"</div>
 <br><div class="g">[Num +] Apply it      [Num −] Deny (tell it why)</div>
-<div class="d">→ Windows writes exactly that line. The file never opens. Nothing else can sneak in.</div>
+<div class="d">→ The guard applies the approved change, while the file remains protected from ordinary writes.</div>
 </div>
 
 <h2>Works with every AI on your PC</h2>
-<p class="sub" style="font-size:17px">Claude Code · Codex · ChatGPT (through Desktop Commander) · Claude Desktop · Cursor · Windsurf · Gemini CLI · Antigravity. Prompts get ignored and editor plug-ins get bypassed in the terminal, but nothing gets past Windows' own file permissions.</p>
+<p class="sub" style="font-size:17px">Claude Code · Codex · ChatGPT (through Desktop Commander) · Claude Desktop · Cursor · Windsurf · Gemini CLI · Antigravity. Prompts get ignored and editor plug-ins get bypassed in the terminal, while Windows permissions restrict ordinary processes. Elevated programs and remote-hosted copies are outside that protection.</p>
 
 <h2>What's free, and what Pro adds</h2>
 <div class="grid">
@@ -80,9 +81,11 @@ footer{color:var(--dim);font-size:13px;padding:50px 0 40px;border-top:1px solid 
 <b>What do I need?</b><p>Windows 10 or 11 with an admin account. That's it: one-click installer, no Python or other setup needed.</p>
 <b>Mac?</b><p>In the works. Founders get it when it's ready.</p>
 <b>Can it lock me out of my own files?</b><p>No. You can unlock anything from the window, and Uninstall releases every file. It's a beta, so keep normal backups too.</p>
-<b>Why does Windows say "unknown publisher"?</b><p>The app isn't signed yet. Signing puts a legal name on every copy, and we're a small studio that stays in the background. So don't take our word for it: the code of the free app is public, GitHub builds it in the open, and each release lists its fingerprint (SHA-256) so you can check your copy is the real one.</p>
+<b>Why does Windows say "unknown publisher"?</b><p>Vesslerware operates under a professional pseudonym by choice. Publicly trusted code signing requires publisher identity verification; the Windows installers are currently unsigned. Take Windows warnings seriously. Check the Free release's published SHA-256 before deciding whether to install it. A matching hash is not a code signature or proof of safety. You can also inspect and build the open-source edition.</p>
 <b>Does it send my code anywhere?</b><p>No. Everything stays on your PC. The optional referee uses your own signed-in AI apps.</p>
 </div>
+
+<section aria-label="Behind the work" style="margin-top:64px;text-align:center;padding:34px 20px;border:1px solid var(--line);border-radius:16px"><p style="font-size:clamp(18px,4vw,30px);font-weight:700;letter-spacing:.22em;margin:0 0 12px">V E S S L E R W A R E</p><h2 style="margin:12px 0;font-size:clamp(22px,4vw,34px)">Known by our work.</h2><p class="small">Precision instruments for the craft of AI-assisted software development.</p><p>Judge the craftsmanship, not the craftsman.</p><p class="small"><i>Vincent J. Kessler</i></p><p><a style="color:var(--fg)" href="https://github.com/vincentjkessler/ai-code-lockout#behind-the-work">Read the maker's note</a></p></section>
 
 <footer>© 2026 VJK Productions · AI Code Lockout founder beta · Provided as-is, no warranty · Questions: <a href="mailto:aicodelockout.help@gmail.com">aicodelockout.help@gmail.com</a></footer>
 </div>

@@ -4,7 +4,7 @@ Lockout stops an AI from changing work you've already finished. Your AI can stil
 
 ## Set it up
 
-1. Double-click `AI-Code-Lockout-Setup.exe`. If Windows shows a blue warning, click **More info**, then **Run anyway**. It appears because the program isn't signed with a paid certificate yet.
+1. Download the installer from the official [Releases](https://github.com/vincentjkessler/ai-code-lockout/releases/latest) page (Free) or your purchase receipt (Pro). Our Windows installers are currently unsigned; Windows may warn about an unknown publisher. For the Free release, compare its SHA-256 against the release notes. A matching hash is not an independent safety guarantee. Read [Behind the work](../README.md#behind-the-work) before deciding whether to run it; if you are not comfortable, do not install it.
 2. Pick the folder where your projects live. Click **Install**, then **Yes** on the Windows box.
 3. Close and reopen your AI apps so they notice Lockout.
 

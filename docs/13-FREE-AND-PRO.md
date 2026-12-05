@@ -29,4 +29,4 @@ The free app protects your work. Pro saves it, checks it and watches it for you.
 - **If the Pro code stops working,** the Pro tools pause. Your locks stay on.
 - **Undo is free.** Undoing one part of a change, and keeping the rest, is Pro.
 
-**Why does Windows say "unknown publisher"?** The app isn't signed yet. Signing puts a legal name on every copy, and we're a small studio that stays in the background. So don't take our word for it: the code of the free app is public, GitHub builds it in the open, and each release lists its fingerprint (SHA-256) so you can check your copy is the real one.
+**Why does Windows say "unknown publisher"?** Vesslerware operates under a professional pseudonym by choice. Publicly trusted code signing requires publisher identity verification, and the Windows installers are currently unsigned. Read [Behind the work](../README.md#behind-the-work). Check the Free release against its published SHA-256; a matching checksum is neither a code signature nor a guarantee of safety.

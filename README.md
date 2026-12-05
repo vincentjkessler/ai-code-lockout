@@ -1,12 +1,24 @@
-<p align="center"><img src="lockout_icon.png" width="96" alt="AI Code Lockout icon"></p>
+<div align="center">
 
-# AI Code Lockout (AICL)
+<h1>V E S S L E R W A R E</h1>
 
-**Your code. Your permission. Your control.**
+<h3>Known by our work.</h3>
+
+<p>Precision instruments for the craft of AI-assisted software development.</p>
+
+</div>
+
+---
+
+<p align="center"><img src="lockout_icon.png" alt="" width="90"></p>
+
+<h2 align="center">AI Code Lockout (AICL)</h2>
+
+<p align="center"><strong>Your code. Your permission. Your control.</strong></p>
 
 Windows file protection for vibe coders and AI-assisted software developers. Keep finished work readable while restricting ordinary programs from modifying locked files without your approval.
 
-[Download the free Windows app](https://github.com/vincentjkessler/ai-code-lockout/releases/latest) · [Get Pro — $19](https://kesslerian40.gumroad.com/l/ajjiz) · [Website](https://vincentjkessler.github.io/ai-code-lockout/) · [User guide](docs/1-USER-GUIDE.md)
+[Download the free Windows app](https://github.com/vincentjkessler/ai-code-lockout/releases/latest) · [Get Pro — $19](https://kesslerian40.gumroad.com/l/ajjiz) · [Website](https://vincentjkessler.github.io/ai-code-lockout/) · [User guide](docs/1-USER-GUIDE.md) · [Behind the work](#behind-the-work)
 
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-3574B9) ![MIT license](https://img.shields.io/badge/Free%20edition-MIT-547C62) ![Beta](https://img.shields.io/badge/Status-Beta-D08136)
 
@@ -26,12 +38,11 @@ Windows file protection for vibe coders and AI-assisted software developers. Kee
 ## Get started
 
 - **Windows 10/11:** download the free installer from [Releases](https://github.com/vincentjkessler/ai-code-lockout/releases/latest). Python is not required for the packaged app.
-- The installer is currently unsigned. Compare its SHA-256 with the release notes before deciding whether to run it.
+- The installer is currently unsigned. Read [Behind the work](#behind-the-work) and check the SHA-256 in the release notes before deciding whether to run it.
 - Start with a disposable project and follow the [user guide](docs/1-USER-GUIDE.md).
 - For AI integration instructions, see [For AIs](docs/6-FOR-AIS.md).
 
 ## Choose your edition
-
 
 | What you can do | Free | Pro |
 |---|---|---|
@@ -53,10 +64,17 @@ Windows file protection for vibe coders and AI-assisted software developers. Kee
 | Alerts on your phone | | ✔ |
 | Undo one part of a change and keep the rest | | ✔ |
 
-
 The free edition includes an installer and MIT-licensed source. Pro is a separate installer with additional features; its proprietary components are not included in this repository.
 
-**Founding launch:** AICL Pro is $19 (regular price $39). Add ConcertedAI Pro for $10 where offered at checkout. The combined offer is $29. The first 500 qualifying paying customers across both products and the bundle receive Bedz free when it launches, while the shared allocation lasts. A bundle or upgrade does not award a duplicate entitlement.
+## The Founding 500
+
+| AICL Pro | ConcertedAI Pro | Both |
+|:--:|:--:|:--:|
+| **$19** ~~$39~~ | **$19** ~~$39~~ | **$29** ~~$78~~ |
+
+The first **500 qualifying paying customers**, shared across both individual products and the bundle, receive **Bedz free when it launches**. Add the other product for $10 where offered at checkout. A bundle or upgrade does not award a second Bedz entitlement. The launch prices may continue after the shared allocation is exhausted.
+
+[Get AICL Pro](https://kesslerian40.gumroad.com/l/ajjiz)
 
 ## How protection works
 
@@ -94,4 +112,26 @@ Report reproducible bugs through [Issues](https://github.com/vincentjkessler/ai-
 
 Free edition: [MIT license](LICENSE).
 
-**Vesslerware · Precision instruments for AI-assisted software development.**
+## Behind the work
+
+> Who we are is considerably less interesting than what we're building.
+>
+> Vesslerware operates under a professional pseudonym, by choice. Conventional, publicly trusted code signing requires verification of the publisher's identity. For now, the Windows installers remain unsigned; we're not ready to step out from behind the work.
+>
+> But privacy should never come at the expense of transparency.
+>
+> Inspect the open-source edition. Build it yourself. Examine the architecture. Verify the releases. Question the decisions.
+>
+> **Judge the craftsmanship, not the craftsman.**
+>
+> Perhaps one day we'll introduce ourselves.
+>
+> Until then, there's work to be done.
+>
+> — *Vincent J. Kessler*
+
+Windows may warn about an unsigned installer or display an unknown publisher. Treat those warnings seriously. A published SHA-256 checksum can confirm that a download matches the published file; it does not establish who signed it or prove that it is safe. If you prefer not to run an unsigned installer, inspect and build the open-source edition yourself. [Learn about Windows code signing](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/code-signing-options).
+
+---
+
+<p align="center"><strong>V E S S L E R W A R E</strong><br>Known by our work.</p>
