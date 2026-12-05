@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AI Code Lockout Watch",
+  "version": "0.1.0",
+  "description": "Watches AI app builders (Lovable first) and alerts you the moment the AI changes a file you marked as finished.",
+  "author": "VJK Productions",
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": { "default_title": "AI Code Lockout Watch: show locked files", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["storage", "notifications"],
+  "content_scripts": [
+    {
+      "matches": ["https://lovable.dev/*", "https://*.lovable.dev/*", "https://bolt.new/*", "https://v0.dev/*", "https://v0.app/*", "https://replit.com/*"],
+      "js": ["core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

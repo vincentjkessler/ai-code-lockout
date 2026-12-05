@@ -1,0 +1,62 @@
+AI CODE LOCKOUT · Beta (Windows)
+================================
+
+Lock finished files on your Windows PC so local AI coding tools can read them,
+while changes, moves, and deletes require approval through Windows permissions
+and Lockout's background service.
+
+WHAT LOCKOUT PROTECTS (AND HONEST LIMITS)
+- Blocked on this PC: Locked files inside your chosen project folders are
+  protected by Windows file permissions against normal user-level programs
+  (Claude Code, Codex, ChatGPT via Desktop Commander, Cursor, Windsurf,
+  Gemini, Antigravity).
+- Smooth exact-change popups (EDIT?): Claude Code, Desktop Commander, and
+  AI apps connected through Lockout's plug-in send exact before/after changes
+  for approval without unlocking the file. Other local tools receive Windows
+  "access denied" until you approve an edit or temporary unlock.
+- Honest limits: Lockout does not claim unbreakable immunity. Cloud/browser
+  builders (Bolt, Replit, Lovable) edit copies on their own servers, not on
+  your PC; unlocked files remain editable (Saved Copies keeps backups); and
+  clicking Yes on an unfamiliar Windows Admin prompt grants full PC access.
+- Second AI (Pro, optional): Runs in Advise Only mode by default so a
+  second AI's opinion appears on your popup while you still press Yes. A
+  second AI is a helpful second opinion, not a security guarantee, and files
+  marked Human Approval Only or secret never allow AI auto-approval.
+
+WHAT YOU NEED
+- Windows 10 or 11 with an admin account (click "Yes" once — no Python needed!)
+
+INSTALL (1 minute)
+1. Double-click the Setup file you downloaded (if Windows shows SmartScreen, click More info -> Run anyway).
+2. Pick the folder where your projects live, click Install, and click Yes on Windows' permission box.
+   Nothing is locked yet — it only locks what you (or an AI, with your OK) choose.
+3. BOUGHT PRO? Use the Pro installer from your purchase page, then click "Turn on Pro" in the left sidebar
+   and paste the code from your receipt email.
+4. Restart your AI apps (Claude, Codex, Cursor, Windsurf...) so they load the lockout tools.
+
+DAILY USE (DESKTOP & LAPTOP)
+- An AI finishes a core file -> green LOCK? popup (shows which AI is asking right on the lock).
+  Press Num + (or click Lock This File) to lock it.
+- An AI wants to change a locked file -> orange EDIT? popup shows the exact red/green lines.
+  Press Num + to apply just those lines — the file stays locked.
+- Num - says No or Ask Me Later. Every picker stays inside the app (no Windows Explorer popups).
+- LAPTOP (NO NUMPAD)? Click "Choose my keys -> Laptop (F9/F10/F8)" on any popup, or click the buttons.
+  Press Num / or Alt+Shift+L anytime to jump straight to waiting popups.
+- Saved Copies: bring back deleted files without wiping newer work.
+- What Changed: see what each request really did. With Pro, undo one part and keep your other edits.
+
+FREE AND PRO
+- Free: locks, popups, exact changes with Undo, the Tests list, Live Work, Check a Download,
+  and bringing back deleted files.
+- Pro: saving copies of what works and going back to them, a second AI, locking part of a file,
+  hiding secret files, asking before publishing, finding private keys, checking that features
+  still work, phone alerts, and undoing one part of a change.
+
+UNINSTALL
+Open AI Code Lockout -> Settings & Help -> Remove Lockout -> Yes.
+Every locked file is unlocked cleanly and backed-up AI settings are restored.
+
+MORE
+- Free & Open-Source Core (MIT): https://github.com/vincentjkessler/ai-code-lockout
+- Website: https://vincentjkessler.github.io/ai-code-lockout/
+- Questions or bugs: aicodelockout.help@gmail.com (or reply to your purchase email).

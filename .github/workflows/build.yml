@@ -1,0 +1,24 @@
+name: Build Free Core Installer
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: pip install pyinstaller cryptography pillow
+      - name: Build Free Core Setup.exe
+        run: python packaging/build_exe.py --free
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AI-Code-Lockout-Free-Setup
+          path: dist/AI-Code-Lockout-Free-Setup.exe

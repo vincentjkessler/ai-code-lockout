@@ -1,0 +1,6 @@
+build/
+dist/
+_private/
+__pycache__/
+*.pyc
+_chats/

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Code Lockout · Stop AIs from breaking code that already works</title>
+<meta name="description" content="Windows itself locks your finished code. Every AI can read it, none can overwrite it. Approve exact changes with one key. Founder beta, $5.">
+<link rel="icon" href="lockout_icon.png">
+<style>
+:root{--bg:#0b0e14;--card:#141923;--line:#222938;--fg:#f1f5f9;--dim:#94a3b8;--grn:#10b981;--org:#e0812b;--red:#ef4444;--blu:#3b82f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;gap:10px;padding:18px 0;font-weight:700}nav img{width:30px;height:30px}
+.tag{display:inline-block;font-size:13px;letter-spacing:.04em;color:var(--grn);border:1px solid #10b98155;border-radius:99px;padding:3px 12px;margin-top:30px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.02em}
+.sub{font-size:20px;color:var(--dim);max-width:720px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:30px 0 8px}
+.btn{display:inline-block;background:var(--grn);color:#04130d;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:12px;font-size:18px}
+.btn:hover{filter:brightness(1.1)}.small{color:var(--dim);font-size:14px}
+.demo{margin:44px 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;font:14px/1.7 Consolas,monospace;overflow-x:auto}
+.demo .o{color:var(--org);font-weight:700}.demo .g{color:var(--grn);font-weight:700}.demo .r{color:#f08a80}.demo .a{color:#7fd99a}.demo .d{color:var(--dim)}
+h2{font-size:30px;margin:64px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--dim);font-size:15.5px}
+.why li{margin:8px 0;color:var(--dim)}.why b{color:var(--fg)}
+.price{background:linear-gradient(160deg,#10241c,#141923);border:1px solid #10b98166;border-radius:18px;padding:30px;margin-top:20px}
+.price .big{font-size:52px;font-weight:800}.price ul{color:var(--dim)}
+.faq b{display:block;margin-top:18px}.faq p{margin:4px 0;color:var(--dim)}
+footer{color:var(--dim);font-size:13px;padding:50px 0 40px;border-top:1px solid var(--line);margin-top:60px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><img src="lockout_icon.png" alt="">AI Code Lockout</nav>
+
+<span class="tag">BETA · WINDOWS 10/11</span>
+<h1>Stop AIs from breaking code that already works.</h1>
+<p class="sub">You asked for a bigger button. The AI "improved" your checkout math too. AI Code Lockout hands your finished code to <b>Windows itself</b>: every AI can still read it, none can overwrite it, and you approve exact changes with one key.</p>
+<div class="cta"><a class="btn" href="https://kesslerian40.gumroad.com/l/ajjiz">Get Pro · $19</a><a class="btn" href="https://github.com/vincentjkessler/ai-code-lockout/releases/latest">Download free</a><span class="small">Pro is one payment. Refund if it doesn't work for you.</span></div>
+
+<div class="demo">
+<div class="o">✏ EDIT?  Claude wants this exact change to a locked file:</div>
+<div>checkout_math.js · +1 line added · −1 removed</div>
+<div class="r">-  return subtotal * 1.07;</div>
+<div class="a">+  return subtotal * 1.08;</div>
+<div class="d">Why: "the user asked to update the tax rate"</div>
+<br><div class="g">[Num +] Apply it      [Num −] Deny (tell it why)</div>
+<div class="d">→ Windows writes exactly that line. The file never opens. Nothing else can sneak in.</div>
+</div>
+
+<h2>Works with every AI on your PC</h2>
+<p class="sub" style="font-size:17px">Claude Code · Codex · ChatGPT (through Desktop Commander) · Claude Desktop · Cursor · Windsurf · Gemini CLI · Antigravity. Prompts get ignored and editor plug-ins get bypassed in the terminal, but nothing gets past Windows' own file permissions.</p>
+
+<h2>What's free, and what Pro adds</h2>
+<div class="grid">
+<div class="card"><h3>🔒 Free</h3><ul><li>Lock finished files, so Windows itself refuses changes to them</li><li>Popups you answer with one key, and the exact lines before you say yes</li><li>Undo the last change an AI made to a locked file</li><li>Works with Claude, Codex, ChatGPT, Cursor, Windsurf and Gemini on your PC</li><li>The Tests list: what your AI tested, and how, in plain words</li><li>Live Work: which files an AI is working on right now</li><li>Check a Download: see what a zip would change before it touches your project</li><li>Bring back deleted files</li></ul></div>
+<div class="card"><h3>⭐ Pro adds</h3><ul><li>Save a copy of what works, one feature or the whole project, and go back to it</li><li>Have a second AI check each change</li><li>Lock only the finished part of a file</li><li>Hide secret files, so Claude sees the names in them but not the values</li><li>Get asked before anything is published</li><li>Find private keys in the wrong place, also right before you publish</li><li>Check that features still work after a change</li><li>Alerts on your phone</li><li>Undo one part of a change and keep the rest</li></ul></div>
+</div>
+
+<h2>Why it's different</h2>
+<ul class="why">
+<li><b>Not a prompt.</b> AIs forget instructions. Windows doesn't.</li>
+<li><b>Not an editor plug-in.</b> It covers the terminal, other apps and every AI at once.</li>
+<li><b>Built for vibe coders.</b> Plain-language popups. You never need to know which file is "core": the AI offers, you press one key.</li>
+</ul>
+
+<div class="price">
+<div class="small">BETA</div>
+<div class="big">$19 <span class="small">one-time</span></div>
+<ul>
+<li>Everything in Free and Pro, on all your Windows PCs</li>
+<li>Free updates during the beta, and founders keep the Pro features</li>
+<li>Uses the AI apps you already have: no extra AI costs, nothing sent to us</li>
+</ul>
+<a class="btn" href="https://kesslerian40.gumroad.com/l/ajjiz">Get it now</a>
+</div>
+
+<h2>Questions</h2>
+<div class="faq">
+<b>What do I need?</b><p>Windows 10 or 11 with an admin account. That's it: one-click installer, no Python or other setup needed.</p>
+<b>Mac?</b><p>In the works. Founders get it when it's ready.</p>
+<b>Can it lock me out of my own files?</b><p>No. You can unlock anything from the window, and Uninstall releases every file. It's a beta, so keep normal backups too.</p>
+<b>Why does Windows say "unknown publisher"?</b><p>The app isn't signed yet. Signing puts a legal name on every copy, and we're a small studio that stays in the background. So don't take our word for it: the code of the free app is public, GitHub builds it in the open, and each release lists its fingerprint (SHA-256) so you can check your copy is the real one.</p>
+<b>Does it send my code anywhere?</b><p>No. Everything stays on your PC. The optional referee uses your own signed-in AI apps.</p>
+</div>
+
+<footer>© 2026 VJK Productions · AI Code Lockout founder beta · Provided as-is, no warranty · Questions: <a href="mailto:aicodelockout.help@gmail.com">aicodelockout.help@gmail.com</a></footer>
+</div>
+</body>
+</html>
